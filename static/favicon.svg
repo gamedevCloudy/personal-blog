@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>aayushdev.xyz</title>
+  <g fill="#4a90d9">
+    <circle cx="88" cy="150" r="52"/>
+    <circle cx="168" cy="150" r="52"/>
+    <circle cx="128" cy="118" r="62"/>
+    <rect x="36" y="150" width="184" height="52"/>
+  </g>
+</svg>
