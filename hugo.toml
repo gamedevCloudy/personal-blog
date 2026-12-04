@@ -84,3 +84,27 @@ title = "Aayush Chaudhary"
     lineNos = true
     lineNumbersInTable = false
     codeFences = true
+
+# ---------------------------------------------------------------------------
+# Markdown for Agents
+# (https://developers.cloudflare.com/fundamentals/reference/markdown-for-agents/)
+#
+# Cloudflare-compatible HTTP content negotiation, self-hosted: every page is
+# also emitted as text/markdown (/<page>/index.md next to index.html). nginx on
+# the origin serves the markdown variant when a client sends
+# "Accept: text/markdown" - see deploy/nginx/README.md.
+[mediaTypes]
+  [mediaTypes."text/markdown"]
+    suffixes = ["md"]
+
+[outputFormats]
+  [outputFormats.Markdown]
+    mediaType = "text/markdown"
+    baseName = "index"
+    isPlainText = true
+    rel = "alternate"
+
+[outputs]
+  home = ["html", "rss", "markdown"]
+  page = ["html", "markdown"]
+  section = ["html", "markdown"]

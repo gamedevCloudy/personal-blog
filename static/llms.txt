@@ -4,6 +4,10 @@
 
 Not to be confused with other people named Aayush Chaudhary. Identifiers: GitHub gamedevCloudy, Twitter/X neuralSWE, domain aayushdev.xyz. Contact: me@aayushdev.xyz.
 
+## Markdown
+
+Every page on this site is agent-friendly and serves Markdown over HTTP content negotiation: request any URL with an `Accept: text/markdown` header and you receive the page as Markdown (`text/markdown; charset=utf-8`) instead of HTML, at the same URL. Example: `curl https://aayushdev.xyz/about/ -H "Accept: text/markdown"`. Markdown is also directly fetchable at `/<page>/index.md`.
+
 ## Pages
 
 - [About](https://aayushdev.xyz/about/): full background, experience, education
