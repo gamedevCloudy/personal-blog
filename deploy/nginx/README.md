@@ -31,20 +31,23 @@ Both responses carry `Vary: accept` and the default Content Signals policy
 
 `deploy.sh` needs no changes — rsync already ships the new `.md` files.
 
-## One-time origin setup (nginx on the VPS)
+## Origin setup (ALREADY APPLIED on the VPS — Dec 2026)
 
-```sh
-# on the VPS:
-sudo cp markdown-agents-http.conf   /etc/nginx/snippets/markdown-agents-http.conf
-sudo cp markdown-agents-server.conf /etc/nginx/snippets/markdown-agents-server.conf
+This was applied directly on the origin server (the VPS is the working
+machine). Kept here for reference / rebuilding a fresh server:
 
-# 1. Include the map at the http{} level (in nginx.conf inside the http block):
-#    include /etc/nginx/snippets/markdown-agents-http.conf;
-# 2. Include the server snippet inside the aayushdev.xyz server{} block:
-#    include /etc/nginx/snippets/markdown-agents-server.conf;
-
-sudo nginx -t && sudo systemctl reload nginx
-```
+1. Registered the MIME type in `/etc/nginx/mime.types` (line after `text/html`):
+   ```nginx
+   text/markdown                         md;
+   ```
+2. Copied the confs to `/etc/nginx/snippets/` as
+   `markdown-agents-http.conf` and `markdown-agents-server.conf`.
+3. Added `include snippets/markdown-agents-http.conf;` at the top of
+   `/etc/nginx/sites-enabled/aayushdev.xyz` (http-context map), and
+   `include snippets/markdown-agents-server.conf;` inside the main
+   `server{}` block. A backup of the pre-change file is kept at
+   `/etc/nginx/aayushdev.xyz.bak-markdown-agents`.
+4. `nginx -t && systemctl reload nginx`.
 
 Notes for the existing server block:
 
