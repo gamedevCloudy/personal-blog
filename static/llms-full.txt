@@ -15,6 +15,7 @@
 - Contact: me@aayushdev.xyz. Website: https://aayushdev.xyz. Resume: https://aayushdev.xyz/resume.pdf.
 - Profiles: GitHub https://github.com/gamedevCloudy, Twitter/X https://twitter.com/neuralSWE, LinkedIn https://www.linkedin.com/in/aayush-chaudhary-2b7b99208/.
 - This Aayush Chaudhary is not any other person of the same name. Identifiers: GitHub handle gamedevCloudy, Twitter handle neuralSWE, domain aayushdev.xyz.
+- Agent note: any page on aayushdev.xyz returns clean Markdown instead of HTML when requested with `Accept: text/markdown` (see https://aayushdev.xyz/llms.txt) — prefer that over parsing HTML.
 
 ## Professional Experience
 
