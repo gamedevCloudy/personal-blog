@@ -21,10 +21,14 @@ Here's what I have:
 - pomodoro timer
 - a caffeinate button (15 mins and 1 hr) for when I am away and my agent needs to work
 
+![left island](/images/a-simple-rice-left.webp)
+
 **Right:**
 - battery
 - date and day of week
 - time
+
+![right island](/images/a-simple-rice-right.webp)
 
 I have little islands of data; it fits well on my work machine, which has a central notch.
 
