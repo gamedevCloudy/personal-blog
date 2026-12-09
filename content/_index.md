@@ -1,8 +1,12 @@
 I'm Aayush.
 
-I like to craft. So far, I have tried - music production, pixel art, digital art, running an Instagram page (~700 followers), videos (~1k views/video, 404 subs), and games (worked with 4+ top publishers in hypercasual games).
+I have built my career in Applied AI - building agents, harnesses and more!
 
-I have built my career in Applied AI - building and shipping GenAI systems, agents and much more!
+I am aka cloudy and [peacock](https://x.com/neuralSWE) on X.
+
+I like to craft. So far, I have tried - music production, pixel art,\
+digital art, running an Instagram page (~700 followers),\
+videos (~1k views/video, 404 subs), and games (worked with 4+ top publishers in hypercasual games).
 
 This blog is a collection of memories, thoughts and things I built - so I don't forget who I am!
 
