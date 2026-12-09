@@ -1,46 +1,61 @@
 <style>
-  /* One Dark Pro palette, applied in both light and dark system modes */
+  /* Greenpath palette; fixed across light and dark system modes */
   :root,
   :root[data-theme] {
-    --background-color: #282c34;
-    --heading-color: #e6e6e6;
-    --text-color: #abb2bf;
-    --link-color: #61afef;
-    --visited-color: #c678dd;
-    --blockquote-color: #9da5b4;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --background-color: #282c34;
-      --heading-color: #e6e6e6;
-      --text-color: #abb2bf;
-      --link-color: #61afef;
-      --visited-color: #c678dd;
-      --blockquote-color: #9da5b4;
-    }
+    --background-color: #14251D;
+    --heading-color: #EAF4D7;
+    --text-color: #CDDCC6;
+    --link-color: #B4E887;
+    --visited-color: #A8D9C1;
+    --blockquote-color: #BDD3B9;
+    --code-background-color: #22382C;
+    --code-color: #C5ED97;
+    --muted-color: #9AAF9E;
+    --border-color: #718A75;
   }
 
   code {
-    background-color: #21252b;
-    color: #98c379;
+    background-color: var(--code-background-color);
+    color: var(--code-color);
   }
 
-  .highlight code {
-    background-color: transparent;
-    color: inherit;
+  .highlight pre {
+    background-color: var(--code-background-color) !important;
+    color: var(--code-color) !important;
+  }
+
+  .highlight code,
+  .highlight span {
+    background-color: transparent !important;
+    color: var(--code-color) !important;
   }
 
   blockquote {
-    border-left-color: #5c6370;
+    border-left-color: var(--border-color);
   }
 
   time {
-    color: #5c6370;
+    color: var(--muted-color);
   }
 
   hr {
-    border-top-color: #3e4451;
+    border-top-color: var(--border-color);
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.15em;
+  }
+
+  .title,
+  .title:hover {
+    text-decoration: none;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--link-color);
+    outline-offset: 3px;
   }
 
   .img-row {
